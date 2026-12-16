@@ -35,6 +35,7 @@ concepte greșește** și **ce pagini din curs să recitească**.
 - [Securitate](#securitate)
 - [Limite cunoscute](#limite-cunoscute)
 - [Documentație](#documentație)
+- [Licență](#licență)
 
 ## Funcționalități
 
@@ -308,3 +309,10 @@ Parolele sunt hash-uite cu **Argon2**, autentificarea folosește **JWT**, iar lo
 | [docs/uml/](docs/uml/README.md) | diagramele UML |
 | [docs/plan-de-dezvoltare.md](docs/plan-de-dezvoltare.md) | planul de dezvoltare pe pași |
 | [docs/design-8bit/](docs/design-8bit/README.md) | sistemul vizual 8-bit și prototipul |
+
+## Licență
+
+Copyright (c) 2026 Frentiu Catalin. **All rights reserved.**
+
+Proiect realizat în cadrul disciplinei Inginerie Software, Universitatea Tehnică din Cluj-Napoca
+(UTCN). Codul este public doar pentru consultare; detalii în [LICENSE](LICENSE).
